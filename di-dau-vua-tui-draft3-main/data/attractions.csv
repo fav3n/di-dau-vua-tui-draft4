@@ -1,0 +1,69 @@
+city,place,category,ticket_price,source_note,image
+Sa Pa,Bản Cát Cát,Văn hoá,100000,"Ước tính vé tham quan người lớn ~100.000đ (chưa gồm xe ôm/đi bộ, đồ lưu niệm); đối chiếu tại Cổng TT Du lịch Sa Pa/UBND phường Sa Pa",
+Sa Pa,Sun World Fansipan Legend (cáp treo),Thiên nhiên,850000,Ước tính vé cáp treo khứ hồi người lớn ~850.000đ; tàu hỏa Mường Hoa & tàu leo núi mua thêm (xem bảng giá tại Sun World https://sunworld.vn / Sun Paradise Land https://sunparadiseland.com),https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Fansipan_Cable_Car.jpg/500px-Fansipan_Cable_Car.jpg
+Sa Pa,Núi Hàm Rồng,Thiên nhiên,100000,"Ước tính vé vào cổng người lớn ~100.000đ (vườn lan, sân Trời, cổng Trời); đối chiếu tại quầy vé khu du lịch Hàm Rồng",https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Nui_Ham_Rong_mua_xuan.jpg/500px-Nui_Ham_Rong_mua_xuan.jpg
+Sa Pa,Thác Bạc,Thiên nhiên,20000,Ước tính vé vào cổng ~20.000đ/người; đối chiếu tại quầy vé thác Bạc (Quốc lộ 4D),https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Thacbac3.jpg/500px-Thacbac3.jpg
+Hạ Long,Vịnh Hạ Long (vé tham quan tuyến 1),Thiên nhiên,290000,"Ước tính vé tham quan vịnh tuyến 1 người lớn ~290.000đ, chưa gồm vé tàu/tour (tour ghép ~400–800k); BQL Vịnh Hạ Long (https://halong.quangninh.gov.vn)",https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ha_Long_bay_The_Kissing_Rocks.jpg/500px-Ha_Long_bay_The_Kissing_Rocks.jpg
+Hạ Long,Sun World Hạ Long (cáp treo Nữ Hoàng),Giải trí,400000,"Ước tính vé combo cáp treo + trò chơi ~400.000đ/người, vào cổng công viên không thu phí; đối chiếu tại Sun World (https://sunworld.vn)",
+Hạ Long,Bảo tàng Quảng Ninh,Lịch sử,40000,Ước tính vé vào cửa người lớn ~40.000đ; đối chiếu tại Bảo tàng Quảng Ninh,https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Quang_Ninh_Museum_facade_1.jpg/500px-Quang_Ninh_Museum_facade_1.jpg
+Hạ Long,Chợ đêm Hạ Long,Ẩm thực,0,Miễn phí vào cổng; chi phí ăn uống/mua sắm tính ở cột food_per_day,
+Hà Giang,Cột cờ Lũng Cú,Lịch sử,25000,Ước tính vé tham quan ~25.000đ/người; đối chiếu tại BQL Cột cờ Lũng Cú (Đồng Văn),https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/C%E1%BB%99t_c%E1%BB%9D_L%C5%A9ng_C%C3%BA.JPG/500px-C%E1%BB%99t_c%E1%BB%9D_L%C5%A9ng_C%C3%BA.JPG
+Hà Giang,Dinh thự họ Vương,Văn hoá,30000,"Ước tính vé tham quan ~30.000đ/người; đối chiếu tại Dinh thự Vương Chí Sình (Sà Phìn, Đồng Văn)",https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Dinh_th%E1%BB%B1_vua_M%C3%A8o_h%E1%BB%8D_V%C6%B0%C6%A1ng_-_Vuong%E2%80%99s_Palace%2C_%C4%90%E1%BB%93ng_V%C4%83n.jpg/500px-Dinh_th%E1%BB%B1_vua_M%C3%A8o_h%E1%BB%8D_V%C6%B0%C6%A1ng_-_Vuong%E2%80%99s_Palace%2C_%C4%90%E1%BB%93ng_V%C4%83n.jpg
+Hà Giang,Sông Nho Quế (đi thuyền),Thiên nhiên,150000,"Ước tính vé thuyền khoảng 150.000–170.000đ/người, chưa gồm đèo Mã Pí Lèng; đối chiếu tại bến thuyền Sông Nho Quế",https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg/500px-S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg
+Hà Giang,Phố cổ Đồng Văn,Văn hoá,0,Miễn phí tham quan; chợ phiên Đồng Văn họp sáng Chủ nhật hàng tuần,
+Ninh Bình,Khu du lịch Tràng An,Thiên nhiên,250000,Ước tính vé gồm tham quan + thuyền người lớn ~250.000đ; đối chiếu tại KDL Tràng An (https://trangan.vn),https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Trangan1k.jpg/500px-Trangan1k.jpg
+Ninh Bình,Tam Cốc - Bích Động,Thiên nhiên,120000,"Ước tính vé vào cổng ~120.000đ + thuyền ~150.000đ/người (thuyền 2 khách, chia đôi); đối chiếu tại BQL KDL Tam Cốc - Bích Động",https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Muaxuantamcoc.jpg/500px-Muaxuantamcoc.jpg
+Ninh Bình,Hang Múa,Thiên nhiên,100000,Ước tính vé người lớn ~100.000đ (leo ~500 bậc ngắm Tam Cốc); đối chiếu tại quầy vé Hang Múa,https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Tam_Coc_by_Tuan_Mai_%22007%22_%288888350545%29.jpg/500px-Tam_Coc_by_Tuan_Mai_%22007%22_%288888350545%29.jpg
+Ninh Bình,Chùa Bái Đính,Tâm linh,0,Miễn phí vào cổng; xe điện nội khu ~30.000–40.000đ/người (tuỳ chặng),https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Chua_Bai_Dinh_X8.JPG/500px-Chua_Bai_Dinh_X8.JPG
+Tam Đảo,Nhà thờ đá Tam Đảo,Văn hoá,0,Miễn phí tham quan,
+Tam Đảo,Thiền viện Trúc Lâm Tây Thiên,Tâm linh,0,Miễn phí vào cổng; cáp treo Tây Thiên là dịch vụ trả phí riêng (nếu đi),https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Zen_Monastery_Truc_Lam_Tay_Thien.JPG/500px-Zen_Monastery_Truc_Lam_Tay_Thien.JPG
+Tam Đảo,Cáp treo Tam Đảo,Giải trí,200000,"Ước tính vé khứ hồi ~200.000đ/người; độ tin cậy thấp, cần đối chiếu trước khi dùng (website Tam Đảo https://tamdao.vinhphuc.gov.vn)",
+Tam Đảo,Chợ đêm Tam Đảo,Ẩm thực,0,Miễn phí vào cổng; chi phí ăn uống tính ở cột food_per_day,
+Đồng Hới - Phong Nha,Động Phong Nha,Thiên nhiên,150000,BQL VQG Phong Nha - Kẻ Bàng (https://phongnhakebang.vn) — vé tham quan 150.000đ + thuyền ghép ~110.000đ/người,
+Đồng Hới - Phong Nha,Động Thiên Đường,Thiên nhiên,250000,BQL VQG Phong Nha - Kẻ Bàng (https://phongnhakebang.vn) — vé vào cổng người lớn 250.000đ,
+Đồng Hới - Phong Nha,Khu du lịch Sinh thái Suối Nước Moọc,Thiên nhiên & Trải nghiệm,180000,BQL VQG Phong Nha - Kẻ Bàng (https://phongnhakebang.vn) — vé trọn gói dịch vụ vui chơi suối,
+Đồng Hới - Phong Nha,Sông Chày - Hang Tối,Thiên nhiên & Mạo hiểm,450000,"BQL VQG Phong Nha - Kẻ Bàng (https://phongnhakebang.vn) — vé trọn gói zipline, chèo kayak, tắm bùn",https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Phongnhakebang6.jpg/500px-Phongnhakebang6.jpg
+Huế,Đại Nội Huế,Di tích & Văn hoá,200000,Trung tâm Bảo tồn Di tích Cố đô Huế (https://hueworldheritage.org.vn) — vé niêm yết người lớn,
+Huế,Lăng Khải Định,Di tích & Văn hoá,150000,Trung tâm Bảo tồn Di tích Cố đô Huế (https://hueworldheritage.org.vn) — vé niêm yết người lớn,https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/L%C4%83ng_Kh%E1%BA%A3i_%C4%90%E1%BB%8Bnh_-_NKS.jpg/500px-L%C4%83ng_Kh%E1%BA%A3i_%C4%90%E1%BB%8Bnh_-_NKS.jpg
+Huế,Lăng Tự Đức,Di tích & Văn hoá,150000,Trung tâm Bảo tồn Di tích Cố đô Huế (https://hueworldheritage.org.vn) — vé niêm yết người lớn,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Annam_-_Hu%C3%A9_-_Pavillons_sur_le_bassin_fleuri_au_Tombeau_de_Tu-Duc.jpg/500px-Annam_-_Hu%C3%A9_-_Pavillons_sur_le_bassin_fleuri_au_Tombeau_de_Tu-Duc.jpg
+Huế,Lăng Minh Mạng,Di tích & Văn hoá,150000,Trung tâm Bảo tồn Di tích Cố đô Huế (https://hueworldheritage.org.vn) — vé niêm yết người lớn,https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/L%C4%83ng_Minh_M%E1%BA%A1ng_-_Minh_L%C3%A2u_%282024%29_-_img_02.jpg/500px-L%C4%83ng_Minh_M%E1%BA%A1ng_-_Minh_L%C3%A2u_%282024%29_-_img_02.jpg
+Đà Nẵng,Sun World Ba Na Hills,Giải trí & Ngắm cảnh,1000000,Sun World (https://sunworld.vn) — giá vé cáp treo khách ngoại tỉnh (người Đà Nẵng 650.000đ),
+Đà Nẵng,Danh thắng Ngũ Hành Sơn,Thiên nhiên & Văn hoá,40000,Cổng TT Du lịch Đà Nẵng (https://danangfantasticity.com) — vé tham quan ngọn Thủy Sơn,
+Đà Nẵng,Công viên Suối khoáng nóng Núi Thần Tài,Giải trí & Nghỉ dưỡng,490000,Núi Thần Tài (https://nuithantai.vn) & Klook (https://www.klook.com/vi) — gói phổ thông người lớn,
+Đà Nẵng,Bảo tàng Điêu khắc Chăm Đà Nẵng,Văn hoá,40000,Bảo tàng Điêu khắc Chăm (https://chammuseum.vn) — vé người lớn 40.000đ (SV 5.000đ),
+Hội An,Phố cổ Hội An,Di tích & Văn hoá,80000,Cổng TT Du lịch Hội An (https://hoianworldheritage.org.vn) — vé khách Việt Nam 80.000đ (khách QT 120.000đ),
+Hội An,VinWonders Nam Hội An,Giải trí,650000,VinWonders (https://vinwonders.com) — vé tiêu chuẩn người lớn (ưu đãi HSSV 380.000đ),https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Vinpearl_Nam_Hoi_An_%2849357445853%29.jpg/500px-Vinpearl_Nam_Hoi_An_%2849357445853%29.jpg
+Hội An,Rừng dừa Bảy Mẫu,Thiên nhiên & Trải nghiệm,150000,Klook Việt Nam (https://www.klook.com/vi) — combo vé tham quan & trải nghiệm thuyền thúng,https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/D%E1%BB%ABa_n%C6%B0%E1%BB%9Bc_3_-_Copy.jpg/500px-D%E1%BB%ABa_n%C6%B0%E1%BB%9Bc_3_-_Copy.jpg
+Hội An,Làng gốm Thanh Hà,Văn hoá,35000,Traveloka (https://www.traveloka.com/vi-vn) — vé tham quan làng nghề người lớn,
+Đảo Lý Sơn,Cổng Tò Vò Lý Sơn,Thiên nhiên,0,Traveloka (https://www.traveloka.com/vi-vn) — điểm check-in thiên nhiên tham quan tự do miễn phí,
+Đảo Lý Sơn,Đảo Bé (An Bình),Thiên nhiên & Biển,150000,Cảng Sa Kỳ (https://cangsaky.com.vn) & Traveloka (https://www.traveloka.com/vi-vn) — vé cano khứ hồi Đảo Lớn – Đảo Bé,
+Đảo Lý Sơn,Chùa Hang Lý Sơn,Văn hoá & Tâm linh,0,Traveloka (https://www.traveloka.com/vi-vn) — di tích thắng cảnh tham quan tự do miễn phí,
+Đảo Lý Sơn,Hang Câu,Thiên nhiên & Biển,20000,Traveloka (https://www.traveloka.com/vi-vn) — vé vào khu cắm trại/bãi biển Hang Câu,
+Quy Nhơn,Kỳ Co,Thiên nhiên & Biển,250000,Du lịch Bình Định (https://dulichbinhdinh.com.vn) & Klook (https://www.klook.com/vi) — vé vào cổng + xe trung chuyển,
+Quy Nhơn,Eo Gió,Thiên nhiên & Ngắm cảnh,25000,Du lịch Bình Định (https://dulichbinhdinh.com.vn) — vé tham quan niêm yết,
+Quy Nhơn,Tháp Đôi Quy Nhơn,Di tích & Văn hoá,20000,Du lịch Bình Định (https://dulichbinhdinh.com.vn) — vé tham quan di tích Chăm Pa,
+Quy Nhơn,Khu dã ngoại Trung Lương,Thiên nhiên & Giải trí,45000,Traveloka (https://www.traveloka.com/vi-vn) — vé vào cổng tham quan & tắm biển,
+Tuy Hòa (Phú Yên),Gành Đá Đĩa,Thiên nhiên,40000,Cổng TT Du lịch Phú Yên (https://phuyentourism.gov.vn) — vé tham quan danh thắng quốc gia,https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a.jpg/500px-G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a.jpg
+Tuy Hòa (Phú Yên),Mũi Điện (Mũi Đại Lãnh),Thiên nhiên & Ngắm cảnh,20000,Cổng TT Du lịch Phú Yên (https://phuyentourism.gov.vn) — vé vào cổng khu danh thắng Bãi Môn - Mũi Điện,
+Tuy Hòa (Phú Yên),Bãi Xép,Thiên nhiên & Biển,20000,Traveloka (https://www.traveloka.com/vi-vn) — vé vào cổng khu du lịch Gành Ông - Bãi Xép,
+Tuy Hòa (Phú Yên),Tháp Nhạn,Di tích & Văn hoá,0,Cổng TT Du lịch Phú Yên (https://phuyentourism.gov.vn) — di tích kiến trúc Chăm mở cửa tự do,
+Phan Rang - Vĩnh Hy,Vịnh Vĩnh Hy,Thiên nhiên & Biển,150000,Traveloka (https://www.traveloka.com/vi-vn) & Klook (https://www.klook.com/vi) — vé tàu đáy kính tham quan vịnh & san hô,https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Vinh_hy_bay.jpg/500px-Vinh_hy_bay.jpg
+Phan Rang - Vĩnh Hy,Hang Rái,Thiên nhiên,20000,BQL VQG Núi Chúa (https://vuonquocgianuichua.vn) — vé tham quan khu bảo tồn Hang Rái,
+Phan Rang - Vĩnh Hy,Tháp Po Klong Garai,Di tích & Văn hoá,20000,Traveloka (https://www.traveloka.com/vi-vn) — vé tham quan cụm tháp Chăm,
+Phan Rang - Vĩnh Hy,Vườn nho Thái An,Trải nghiệm & Nông trại,0,Traveloka (https://www.traveloka.com/vi-vn) — mở cửa tham quan miễn phí (tính phí khi hái nho mua về),
+Mũi Né - Phan Thiết,Bàu Trắng,Thiên nhiên,15000,Du lịch Bình Thuận (https://dulichbinhthuan.com.vn) — vé vào cổng 15.000đ (thuê xe Jeep leo đồi cát ~200.000đ/người ghép),
+Mũi Né - Phan Thiết,Đồi Cát Bay Mũi Né,Thiên nhiên,0,Du lịch Bình Thuận (https://dulichbinhthuan.com.vn) — tham quan tự do miễn phí (thuê ván trượt cát ~30.000đ),
+Mũi Né - Phan Thiết,Suối Tiên Mũi Né,Thiên nhiên,15000,Traveloka (https://www.traveloka.com/vi-vn) — vé vào cổng tham quan suối cát đỏ,
+Mũi Né - Phan Thiết,Lâu đài Rượu Vang RD,Văn hoá & Giải trí,120000,Klook Việt Nam (https://www.klook.com/vi) — vé tham quan hầm rượu + thưởng thức 1 ly vang,
+Đà Lạt,Thác Datanla,Thiên nhiên & Trải nghiệm,80000,"Dalattourist: vé tham quan, trò chơi tính riêng. https://dalattourist.com.vn/dat-ve/buoc1",https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Th%C3%A1c_Datanla.jpg/500px-Th%C3%A1c_Datanla.jpg
+Đà Lạt,Crazy House,Kiến trúc & Văn hoá,80000,"Website chính thức: khách cao từ 1,4m. https://crazyhouse.vn/tham-quan",https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hang_Nga_guesthouse_02.jpg/500px-Hang_Nga_guesthouse_02.jpg
+Đà Lạt,Thiền viện Trúc Lâm,Văn hoá & Tâm linh,0,Vinpearl: tham quan miễn phí; cáp treo tính riêng. https://vinpearl.com/vi/thien-vien-truc-lam-da-lat,https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Zen_Monastery_Truc_Lam_Da_Lat.JPG/500px-Zen_Monastery_Truc_Lam_Da_Lat.JPG
+Đà Lạt,Hồ Xuân Hương,Thiên nhiên & Ngắm cảnh,0,Cổng du lịch Đà Lạt: giá miễn phí. https://dalat.vn/vi/hoxuanhuong,https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Xuan_Huong_Lake_08.jpg/500px-Xuan_Huong_Lake_08.jpg
+Nha Trang,Tháp Bà Ponagar,Di tích & Văn hoá,30000,Báo Khánh Hòa: mức phí từ 01/01/2023; tham khảo thêm bảng giá 2026. https://baokhanhhoa.vn/du-lich/202212/tu-ngay-1-1-2023-ap-dung-muc-thu-phi-moi-o-di-tich-thap-ba-ponagar-va-danh-thang-hon-chong-8273518/,
+Nha Trang,Hòn Chồng,Thiên nhiên & Ngắm cảnh,30000,Báo Khánh Hòa: mức phí từ 01/01/2023; tham khảo thêm bảng giá 2026. https://baokhanhhoa.vn/du-lich/202212/tu-ngay-1-1-2023-ap-dung-muc-thu-phi-moi-o-di-tich-thap-ba-ponagar-va-danh-thang-hon-chong-8273518/,
+Nha Trang,Viện Hải dương học,Khoa học & Văn hoá,40000,Sea You Travel: vé người lớn 40k; sinh viên có thẻ 20k. https://seayoutravel.vn/bang-gia-ve-tham-quan-nha-trang/,
+Nha Trang,VinWonders Nha Trang,Giải trí,1050000,Bảng giá chính thức: vé tiêu chuẩn và cáp treo 2 chiều. https://vinwonders.com/vi/vinwonders-nha-trang-price-and-regulations/,
+Phú Quốc,VinWonders Phú Quốc,Giải trí,1050000,Bảng giá chính thức: vé tiêu chuẩn người lớn. https://vinwonders.com/vi/vinwonders-phu-quoc-price-and-regulations/,
+Phú Quốc,Vinpearl Safari Phú Quốc,Thiên nhiên & Giải trí,950000,"Vinpearl: giá vé 2026, kết quả tìm kiếm có hiển thị giá. https://vinpearl.com/vi/cap-nhat-gia-ve-vinpearl-phu-quoc",
+Phú Quốc,Grand World Phú Quốc,Văn hoá & Giải trí,0,"Miễn phí khu vực chung; dịch vụ/show riêng thu phí. Nguồn tham khảo bảng giá, cần kiểm tra điều kiện cụ thể. https://vinwonders.com/vi/wonderpedia/news/phu-quoc-united-center-gia-ve/",
+Phú Quốc,Sun World Hon Thom,Giải trí & Ngắm cảnh,850000,"Sun World: vé cáp treo khứ hồi người lớn, theo bảng giá 2026. https://sunworld.vn/hon-thom/tin-tuc-sunworld/thong-bao-bang-gia-tai-sun-world-phu-quoc-tu-24-04-2023html",
